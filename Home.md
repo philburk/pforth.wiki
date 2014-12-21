@@ -4,5 +4,6 @@ It was originally developed by Phil Burk while at 3DO and released into the Publ
 
 * [[About PForth|About-PForth]]
 * [[Compiling on Unix or Macintosh|Compiling on Unix]]
+* [[Development Notes]]
 
 More information at:  http://www.softsynth.com/pforth/
