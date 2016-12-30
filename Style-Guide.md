@@ -14,7 +14,9 @@ Indentation - 4 spaces, no tabs
 * Capitalize conditional words, eg. IF ELSE THEN WHILE REPEAT etc.
 * Lower case for regular words, eg. dup swap etc.
 * Align conditionals.
-   
+
+For example:
+
     : NEW.WORD ( x y -- , do something interesting )
         2dup =
         IF +
