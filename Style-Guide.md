@@ -1,8 +1,12 @@
 # DRAFT Style Guide
 
-This guide is a work in progress. I welcome input from other developers.
+This guide is a work in progress. I welcome input from other developers. 
 
-PForth currently has very inconsistent style. I would like to have a consistent style for new additions. And I may apply the new style to old code.
+## Goals
+
+* Consistent style for new additions. When the style is settled I may apply it to old code.
+* Consistent with older projects, specifically [HMSL](https://github.com/philburk/hmsl/blob/master/hmsl/fth/midi_parser.fth).
+* Improve readability.
 
 ## General
 
@@ -10,14 +14,16 @@ Indentation - 4 spaces, no tabs, no trailing spaces
 
 ## Forth
 
-* Capitalize new words when they are defined.
-* Capitalize conditional words, eg. IF ELSE THEN WHILE REPEAT etc.
-* Lower case for other words, eg. dup swap etc.
+* Use upper case for new words when they are defined.
+* Use upper case for conditional words, eg. IF ELSE THEN DO LOOP CASE ENDCASE BEGIN UNTIL WHILE REPEAT etc.
+* Use lower case for other words, eg. dup swap etc.
 * Align conditionals.
+* Forth words in comments should be upper case.
+* Constants should use underscores as separators, eg. MIDI_NUM_PORTS
 
 For example:
 
-    : NEW.WORD ( x y -- , do something interesting )
+    : NEW.WORD ( x y -- , do something interesting without using SWAP )
         2dup =
         IF +
         ELSE *
