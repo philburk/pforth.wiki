@@ -12,6 +12,8 @@ This guide is a work in progress. I welcome input from other developers.
 
 Indentation - 4 spaces, no tabs, no trailing spaces
 
+Exemptions - external code, such as the t_*.fth test files, should keep their original formatting.
+
 ## Forth
 
 ### Letter Case
