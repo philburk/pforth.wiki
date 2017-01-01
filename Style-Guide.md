@@ -8,7 +8,7 @@ This guide is a work in progress. I welcome input from other developers.
 * Consistent with older projects, specifically [HMSL](https://github.com/philburk/hmsl/blob/master/hmsl/fth/midi_parser.fth).
 * Improve readability.
 
-## General
+## Both Forth and 'C'
 
 Indentation - 4 spaces, no tabs, no trailing spaces
 
