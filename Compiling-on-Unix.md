@@ -4,7 +4,7 @@ We provide a simple Makefile for compiling.
 
 ## Details
 
-1. CD to "build/unix"
+1. CD to "platforms/unix"
 2. Enter: make all
 
 This is a complete build. It will create an executable image and associated "pforth.dic" file in the "fth/" folder.
